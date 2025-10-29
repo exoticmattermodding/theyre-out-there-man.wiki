@@ -11,39 +11,26 @@ The mod focuses on **cinematic encounters**, **smooth vehicle physics**, and **i
 
 ## 🌌 Core Features
 
-### 🛸 The Flying Saucer
+### 🛸 The Flying Saucer (Mountable)
 - **Rideable UFO entity** that can be piloted like a hybrid between a **boat** and a **helicopter**.
 - Smooth hover stabilization above terrain using adaptive height algorithms.
-- Supports **formation flight**, allowing multiple saucers to align in dynamic patterns.
+- Supports **formation flight**, allowing multiple saucers to align in dynamic, triangular pattern— such as that of the Phoenix Lights.
 - Includes **idle hover**, **ascend/descend control**, and **pilot camera system** with third-person orbit view.
-- Custom textures and emissive layers for damage states (normal/damaged).
 
 ### 👁️ Abduction Beam
-- Projects a **vertical tractor beam** capable of lifting entities or items.
-- Controlled via the saucer’s pilot interface.
+- Projects a **vertical abduction beam** capable of lifting entities, players, or items.
+- Controlled via a custom keybind.
 - Emits custom light and particle effects.
 - Integrated with sound and animation events for seamless transitions.
 
 ### 🌍 Atmospheric Events
 - Random “close encounter” events trigger during nighttime or storm conditions.
-- Visual and audio cues (distant hums, flickering lights) hint at saucer presence.
-- Ground-level distortions and environmental flicker near abduction zones.
+- Saucers may crash randomly during thunderstorms. Repairing crashed saucers with Alien Tech will result in a survival-friendly mountable saucer.
+- Small chance of being probed during sleep by alien entities.
 
-### 🤖 AI & Formation Logic
-- Saucers can enter **formation mode**, following a designated leader with configurable offset.
-- AI adjusts dynamically for altitude, slope, and terrain obstructions.
-- Autonomous idle patrols when not controlled by a player.
-
-### 🧠 Physics & Control System
-- Smooth vertical tracking with ground interpolation and hover offset.
-- Player input seamlessly mapped to saucer movement vectors.
-- Server-authoritative synchronization minimizes rubberbanding and desyncs.
-- Includes fallback logic when pilot dismounts (returns to idle hover).
-
-### 🔊 Sound & Visual Design
-- Distinct engine hums, abduction beam resonance, and ambient radar pings.
-- Custom particle effects (plasma dust, energy fields).
-- Emissive texture layers glow dynamically at night or during damage states.
+### ⛏ Archaeology
+- Custom Alien face sherd can be found in all archaeology structures.
+- Alien Skulls may also be found in all archaeology structures, and may be bartered with Grey Aliens for advanced technology.
 
 ---
 
@@ -56,15 +43,11 @@ The mod focuses on **cinematic encounters**, **smooth vehicle physics**, and **i
   - `FlyingSaucerRenderer.java` — client rendering and model alignment.
   - `BeamEntity.java` — abduction/beam visuals.
   - `ClientCameraHandler.java` — orbit camera logic.
-- Uses custom **network packets** (`ModNetwork` and `SaucerJumpPacket`) to sync input and effects between client/server.
-
 ---
 
 ## 🧩 Planned Features
 - Ground observer NPCs and panic reactions.
 - Saucer weapon modules (EMP pulse, light flash).
-- Procedural UFO sightings tracked by server logs.
-- Integration with modded dimension biomes.
 
 ---
 
