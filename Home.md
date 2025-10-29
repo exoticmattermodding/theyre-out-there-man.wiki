@@ -56,8 +56,6 @@ The mod focuses on **cinematic encounters**, **smooth vehicle physics**, and **i
 
 **Engine:** Minecraft Forge 47.4.0 (1.20.1)  
 
-**Contributors:** Codex AI, ChatGPT (documentation & logic optimization assistance)
-
 ---
 
 ## 💾 Repository
