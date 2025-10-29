@@ -5,7 +5,7 @@
 
 ## Overview
 **They’re Out There, Man!** (TOTM) introduces mysterious extraterrestrial phenomena to Minecraft — glowing discs in the sky, abduction events, and a growing sense that something is watching.  
-The mod focuses on **cinematic encounters**, **smooth vehicle physics**, and **immersive atmosphere** rather than traditional combat.
+The mod focuses on **cinematic encounters**, **smooth vehicle physics**, and **immersive atmosphere** rather than traditional combat— similar to [From The Fog](https://lunareclipse.studio/creations/from-the-fog).
 
 ---
 
