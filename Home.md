@@ -1,5 +1,5 @@
 # They’re Out There, Man! 👽
-*A Minecraft: Forge 1.20.1 mod by ExoticMatter*
+*A Minecraft Forge 1.20.1 mod by ExoticMatter*
 
 ---
 
